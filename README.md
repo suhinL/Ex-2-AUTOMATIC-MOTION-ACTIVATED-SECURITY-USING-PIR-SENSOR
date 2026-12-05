@@ -74,7 +74,29 @@ o	Cathode (–) of LED: Connect to GND on the Arduino.
 2.	Save the Circuit: Click “Save” at the top of the screen to store your design and code for future use.
 
 ## PROGRAM
+int buttonState = 0;<br>
+void setup()<br>
+{<br>
+  pinMode(2, INPUT);<br>
+  pinMode(LED_BUILTIN, OUTPUT);<br>
+}<br>
+void loop()<br>
+{<br>
+  buttonState = digitalRead(2);<br>
+  if (buttonState == HIGH)<br>
+  {<br>
+    digitalWrite(LED_BUILTIN, HIGH);<br>
+  }<br>
+  else<br>
+  {<br>
+    digitalWrite(LED_BUILTIN, LOW);<br>
+  }<br>
+  delay(10);<br>
+}<br>
+
 ## OUTPUT 
+<img width="467" height="195" alt="image" src="https://github.com/user-attachments/assets/ed9515a7-0d5b-4934-bcff-59af8fd7ce96" />
+<img width="461" height="248" alt="image" src="https://github.com/user-attachments/assets/d041a852-4dae-470c-acf0-4e9fd598d028" />
 
 
 ## Result:
